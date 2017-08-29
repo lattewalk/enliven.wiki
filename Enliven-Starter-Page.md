@@ -7,6 +7,7 @@ Welcome to the enliven wiki!
 `> git config --local user.name "lattewalk"`  
 `> git config --local user.email "lattewalk@gmail.com"`  
 `> cat >.gitignore`  
+`cat >tgitignore
 .gradle
 build
 !gradle/wrapper/gradle-wrapper.jar
@@ -41,3 +42,4 @@ dist/
 nbdist/
 .nb-gradle/
 ^C
+`
